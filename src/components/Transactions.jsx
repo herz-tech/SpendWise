@@ -137,7 +137,7 @@ function Transactions({ onTransactionsChanged }) {
       const response = await fetch(
         isEditing
           ? `${API_BASE_URL}/api/transactions/${editingId}`
-          : `${API_BASE_URL}/api/transactions}`,
+          : `${API_BASE_URL}/api/transactions`,
         {
           method: isEditing ? "PUT" : "POST",
           headers: {
