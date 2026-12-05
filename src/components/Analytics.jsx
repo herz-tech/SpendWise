@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import "./Analytics.css";
-
+import API_BASE_URL from "../api";
 function Analytics({ transactions = [] }) {
   const [selectedMonth, setSelectedMonth] = useState(
     new Date().toISOString().slice(0, 7)
