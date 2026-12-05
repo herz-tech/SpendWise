@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import Analytics from "../components/Analytics";
-import API_URL from "../api";
+import API_BASE_URL from "../api";
 function ReportsPage() {
   const [transactions, setTransactions] = useState([]);
   const token = localStorage.getItem("token");

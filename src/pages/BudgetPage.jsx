@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import Budget from "../components/Budget";
 import CategoryBudgets from "../components/CategoryBudgets";
-
+import API_BASE_URL from "../api";
 function BudgetPage() {
   const [transactions, setTransactions] = useState([]);
   const token = localStorage.getItem("token");

@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import "./ProfilePage.css";
-
+import API_BASE_URL from "../api";
 function ProfilePage() {
   const storedUser = JSON.parse(localStorage.getItem("user") || "{}");
 

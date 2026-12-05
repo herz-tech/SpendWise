@@ -4,7 +4,7 @@ import Analytics from "../components/Analytics";
 import "./Dashboard.css";
 import incomeGirl from "../assets/spendwise-income-girl.png";
 import expenseGirl from "../assets/spendwise-expense-girl.png";
-import API_URL from "../api";
+import API_BASE_URL from "../api";
 function Dashboard() {
   const user = JSON.parse(localStorage.getItem("user") || "null");
   const token = localStorage.getItem("token");
