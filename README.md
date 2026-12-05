@@ -120,4 +120,4 @@ GitHub: [herz-tech](https://github.com/herz-tech)
 
 ⭐ If you find this project interesting, feel free to explore the repository!
 
-(NOTE: Mobile version for this project is not updated)
+( NOTE: The current version of SpendWise is primarily optimized for desktop screens. Mobile responsiveness and navigation improvements are planned for a future update. )
